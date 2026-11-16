@@ -1,6 +1,6 @@
 # Bienvenue sur le profil de Jules 👋
 
-Salut, je m'appelle Jules, j'ai 18 ans et je suis passionné de développement depuis l'âge de 13 ans, accumulant ainsi 5 années d'expérience. Actuellement, à l'Efrei en Bachelor développement web & application.
+Salut, je m'appelle Jules, j'ai 19 ans et je suis passionné de développement depuis l'âge de 13 ans, accumulant ainsi 5 années d'expérience. Actuellement, à l'Efrei en Bachelor développement web & application.
 ## Projets en cours 🚀
 
 - **[Mineral](https://github.com/mineral-dart):** Un projet où je travaille sur la conception de bots Discord en Dart, en architecture hexagonale.
