@@ -1,34 +1,44 @@
-# Bienvenue sur le profil de Jules 👋
 
-Salut, je m'appelle Jules, j'ai 19 ans et je suis passionné de développement depuis l'âge de 13 ans, accumulant ainsi 5 années d'expérience. Actuellement, à l'Efrei en Bachelor développement web & application.
-## Projets en cours 🚀
+# Jules Lofficial
 
-- **[Mineral](https://github.com/mineral-dart):** Un projet où je travaille sur la conception de bots Discord en Dart, en architecture hexagonale.
-- **Expr'Efrei**: réseau social pour les étudiants de l'Efrei -> App mobile, App fullstack monolith
+Développeur full-stack à Bordeaux, étudiant en Bachelor Développement à l'Efrei et freelance.  
+Je code depuis mes 13 ans : du web, du mobile et de l'open source.
 
-## Ancien Projets:
+[Portfolio](https://juleslofficial.fr) · [LinkedIn](https://www.linkedin.com/in/jules-lofficial-b29099227) · [Contact](https://juleslofficial.fr/contact)
 
-- **Conodia:** Un serveur PvP faction 1.8 que je développais avec passion, de 2021 à 2024. On a eu un record de connectés de plus de **+95** connectés simultanés.
+## Projets
 
-## Langages que je maîtrise 💻
+**[Mineral](https://github.com/mineral-dart)**  
+Framework open source pour créer des bots Discord en Dart.
 
-- Dart *(Mineral et autres projets)*
-- Java
-- TypeScript / JavaScript
-- C
-- Rust
+**[Darkey](https://github.com/darkey-dev)**  
+Coffre à secrets open source pour agents IA : ils utilisent les clés d'API et les tokens sans jamais les voir. API, CLI avec serveur MCP et app desktop, en local ou sur un VPS.  
+`Rust` `Axum` `Tauri` `AdonisJS` `React`
 
+**[BecomeSober](https://github.com/PandaGuerrier/becomesober)**  
+App mobile pour arrêter la puff, la cigarette ou la drogue, avec ses propres mots et à son rythme. Le parcours reste sur le téléphone.  
+`TypeScript` `Expo` `AdonisJS` `Inertia`
 
-## Stacks que j'utilise 🛠️
+**[Moviess](https://apps.apple.com/app/moviess/id6840584425)**  
+App iOS pour trouver le film du soir : on choisit une humeur, puis on swipe. Disponible gratuitement sur l'App Store.  
+`TypeScript` `Expo` `AdonisJS` `Inertia`
 
-- **Mineral**
-- **AdonisJs**
-- **NextJs**
-- **ReactJs**
-- **Spigot**
-- **Expo (mobile app)**
-- **Axum (avec Tokio pour l'async)**
-- **Tailwindcss**
+**Nest**  
+Réseau social pour les étudiants de l'Efrei, anciennement Expr'Efrei. Cofondateur et développeur principal.  
+`AdonisJS` `React` `Expo` `PostgreSQL`
 
-N'hésitez pas à explorer mes repositories pour découvrir mes réalisations et n'hésitez pas à me contacter pour discuter de projets passionnants!
-Pour en savoir plus sur moi même, allez sur [mon portofolio](https://pandaguerrier.fr).
+## Expérience
+
+**Tiltio** : développeur full-stack web et mobile, en freelance.
+
+## Avant ça
+
+**Conodia** (2021 - 2024) : serveur Minecraft PvP Faction développé de zéro, avec un pic à plus de 95 joueurs connectés en même temps.
+
+## Stack
+
+| | |
+| --- | --- |
+| **Langages** | TypeScript, Dart, Rust, Java, C |
+| **Web** | AdonisJS, React, Next.js, Tailwind CSS, Axum |
+| **Mobile et desktop** | Expo / React Native, Tauri |
